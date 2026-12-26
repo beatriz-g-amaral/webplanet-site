@@ -30,45 +30,51 @@ export default function SystemFlow() {
 
   return (
     <section id="modulos" className="modulos-section">
-      <div className="container modulos-inner">
-        <span className="eyebrow" style={{ color: 'var(--accent)' }}>G3STOR</span>
-        <h2 className="modulos-heading">Um sistema só — veja onde a informação entra e pra onde ela vai</h2>
-        <p className="modulos-sub">Clique numa área da operação pra ver como ela se conecta com o resto do sistema, sem retrabalho manual entre departamentos.</p>
+      <div className="container modulos-grid">
+        <div className="modulos-text">
+          <span className="eyebrow" style={{ color: 'var(--accent)' }}>G3STOR</span>
+          <h2 className="modulos-heading">Um sistema só — veja onde a informação entra e pra onde ela vai</h2>
+          <p className="modulos-sub">Clique numa área da operação pra ver como ela se conecta com o resto do sistema, sem retrabalho manual entre departamentos.</p>
 
-        <div className="flow-tabs" role="tablist">
-          {ORDER.map((key) => (
-            <button
-              key={key}
-              className={`flow-tab${active === key ? ' is-active' : ''}`}
-              role="tab"
-              aria-selected={active === key}
-              onClick={() => setActive(key)}
-            >
-              {FLOWS[key].label}
-            </button>
-          ))}
+          <div className="flow-tabs" role="tablist">
+            {ORDER.map((key) => (
+              <button
+                key={key}
+                className={`flow-tab${active === key ? ' is-active' : ''}`}
+                role="tab"
+                aria-selected={active === key}
+                onClick={() => setActive(key)}
+              >
+                {FLOWS[key].label}
+              </button>
+            ))}
+          </div>
+
+          <div className="flow-nodes">
+            {ORDER.map((key, i) => (
+              <Fragment key={key}>
+                <div className={`flow-node${active === key ? ' is-active' : ''}`}>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                    {FLOWS[key].icon}
+                  </svg>
+                  <span>{FLOWS[key].label}</span>
+                </div>
+                {i < ORDER.length - 1 && (
+                  <svg className="flow-arrow" width="20" height="14" viewBox="0 0 20 14" fill="none">
+                    <path d="M0 7h17M11 1l6 6-6 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                )}
+              </Fragment>
+            ))}
+          </div>
+
+          <div className="flow-detail">
+            <p>{FLOWS[active].detail}</p>
+          </div>
         </div>
 
-        <div className="flow-nodes">
-          {ORDER.map((key, i) => (
-            <Fragment key={key}>
-              <div className={`flow-node${active === key ? ' is-active' : ''}`}>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  {FLOWS[key].icon}
-                </svg>
-                <span>{FLOWS[key].label}</span>
-              </div>
-              {i < ORDER.length - 1 && (
-                <svg className="flow-arrow" width="20" height="14" viewBox="0 0 20 14" fill="none">
-                  <path d="M0 7h17M11 1l6 6-6 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                </svg>
-              )}
-            </Fragment>
-          ))}
-        </div>
-
-        <div className="flow-detail">
-          <p>{FLOWS[active].detail}</p>
+        <div className="modulos-shot-wrap">
+          <img src="/assets/screens/pipeline-pedidos.jpg" alt="Tela de pipeline de pedidos do G3STOR" className="modulos-shot" />
         </div>
       </div>
     </section>
