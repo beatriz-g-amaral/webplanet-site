@@ -47,15 +47,21 @@ p { margin: 0; }
 .hero-desc { font-size: 18.5px; line-height: 1.6; color: #45453F; max-width: 52ch; }
 .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 10px; }
 
-/* Trust strip */
-.trust-section { border-top: 1px solid #E5E4DC; border-bottom: 1px solid #E5E4DC; padding-block: 40px; }
-.trust-inner { display: flex; flex-direction: column; gap: 28px; }
-.trust-intro { font-size: 15.5px; line-height: 1.6; color: #55554F; max-width: 68ch; }
-.trust-strip { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 24px; }
-.trust-item { display: flex; align-items: center; gap: 12px; }
-.trust-item-title { font-weight: 700; font-size: 15px; }
-.trust-item-desc { font-size: 12.5px; color: #78786F; }
-@media (max-width: 760px) { .trust-strip { grid-template-columns: repeat(2, minmax(0,1fr)); row-gap: 20px; } }
+/* History / editorial stat block */
+.trust-section { border-top: 1px solid #E5E4DC; border-bottom: 1px solid #E5E4DC; padding-block: clamp(48px, 7vw, 72px); }
+.history-block { display: grid; grid-template-columns: auto 1fr; gap: clamp(32px, 6vw, 72px); align-items: center; }
+.history-stat { display: flex; flex-direction: column; gap: 6px; padding-right: clamp(24px, 4vw, 56px); border-right: 1px solid #E5E4DC; }
+.history-stat-number { font-size: clamp(56px, 7vw, 88px); font-weight: 800; letter-spacing: -0.03em; color: #1A1A18; line-height: 1; }
+.history-stat-label { font-size: 14.5px; color: #78786F; max-width: 16ch; }
+.history-points { display: flex; flex-direction: column; gap: 22px; }
+.history-point { display: flex; flex-direction: column; gap: 4px; padding-left: 18px; border-left: 2px solid var(--accent); }
+.history-point-title { font-weight: 700; font-size: 15.5px; color: #1A1A18; }
+.history-point-desc { font-size: 13.5px; line-height: 1.5; color: #78786F; }
+@media (max-width: 760px) {
+  .history-block { grid-template-columns: 1fr; gap: 32px; }
+  .history-stat { flex-direction: row; align-items: baseline; gap: 14px; border-right: none; border-bottom: 1px solid #E5E4DC; padding-right: 0; padding-bottom: 24px; }
+  .history-stat-label { max-width: none; }
+}
 
 /* Services / scope inspector */
 .services-section { padding-block: clamp(48px, 7vw, 80px); }
