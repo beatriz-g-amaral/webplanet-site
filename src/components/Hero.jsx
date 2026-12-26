@@ -6,10 +6,10 @@ export default function Hero() {
       <div className="container hero-grid">
         <div className="hero-inner">
           <span className="eyebrow">Software · ERP · Cloud</span>
-          <h1 className="hero-title">Um ERP completo pra gerir cada parte do seu negócio.</h1>
+          <h1 className="hero-title">Software sob medida, ERP que não trava e cloud que aguenta a operação.</h1>
           <p className="hero-desc">
-            Financeiro, comercial, compras, produção e atendimento — tudo em um sistema só,
-            hospedado na nossa própria nuvem e acessível também pelo celular.
+            Desenvolvimento, o ERP G3STOR e hospedagem cloud própria — construídos pelo mesmo
+            time há mais de 25 anos, pra operações que não podem parar.
           </p>
           <div className="hero-actions">
             <a href={WHATSAPP_URL}><button className="btn-primary">Faça sua cotação</button></a>
