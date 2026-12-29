@@ -16,7 +16,7 @@ const POINTS = [
 export default function TrustStrip() {
   return (
     <section className="trust-section">
-      <div className="container history-block">
+      <div className="container history-block reveal">
         <div className="history-stat">
           <span className="history-stat-number">25+</span>
           <span className="history-stat-label">anos de operação contínua</span>

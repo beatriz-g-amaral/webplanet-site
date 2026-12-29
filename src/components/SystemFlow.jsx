@@ -30,7 +30,7 @@ export default function SystemFlow() {
 
   return (
     <section id="modulos" className="modulos-section">
-      <div className="container modulos-grid">
+      <div className="container modulos-grid reveal">
         <div className="modulos-text">
           <span className="eyebrow" style={{ color: 'var(--accent)' }}>G3STOR</span>
           <h2 className="modulos-heading">Um sistema só — veja onde a informação entra e pra onde ela vai</h2>

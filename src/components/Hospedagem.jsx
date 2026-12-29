@@ -73,7 +73,7 @@ export default function Hospedagem() {
 
   return (
     <section id="hospedagem" className="hospedagem-section">
-      <div className="container hospedagem-inner">
+      <div className="container hospedagem-inner reveal">
         <h2 className="section-heading">Infraestrutura sob medida pro tamanho da sua operação</h2>
         <p className="section-sub">Hospedagem de site, e-mail e loja virtual. Veja o que muda na prática entre um plano e outro.</p>
 

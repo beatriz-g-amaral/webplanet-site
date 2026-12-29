@@ -43,7 +43,7 @@ const CheckIcon = () => (
 export default function Services() {
   return (
     <section id="servicos" className="services-section">
-      <div className="container services-inner">
+      <div className="container services-inner reveal">
         <h2 className="section-heading">O que fazemos além do ERP</h2>
         <p className="section-sub">O escopo de cada frente, direto ao ponto.</p>
 

@@ -3,7 +3,7 @@ import { WHATSAPP_URL } from './Header.jsx';
 export default function MobileSection() {
   return (
     <section id="mobile" className="mobile-section">
-      <div className="container mobile-inner">
+      <div className="container mobile-inner reveal">
         <div className="mobile-device-wrap">
           <div className="field-device">
             <img src="/assets/screens/dashboard-mobile.jpg" alt="G3STOR rodando no navegador do celular" className="field-device-shot" />
