@@ -10,6 +10,7 @@ import Testimonial from './components/Testimonial.jsx';
 import Hospedagem from './components/Hospedagem.jsx';
 import CTA from './components/CTA.jsx';
 import Footer from './components/Footer.jsx';
+import Mascot from './components/Mascot.jsx';
 import { initReveal } from './reveal.js';
 
 export default function App() {
@@ -30,6 +31,7 @@ export default function App() {
       <Hospedagem />
       <CTA />
       <Footer />
+      <Mascot />
     </div>
   );
 }
